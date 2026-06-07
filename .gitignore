@@ -1,0 +1,22 @@
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env
+frontend/.env.*
+frontend/.DS_Store
+
+# C++/CMake Backend
+backend/build/
+backend/CMakeCache.txt
+backend/CMakeFiles/
+backend/Makefile
+backend/cmake_install.cmake
+backend/cloudzip_server
+backend/compile_commands.json
+compile_commands.json
+backend/storage/
+
+# macOS
+.DS_Store
+*.swp
